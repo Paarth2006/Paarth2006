@@ -23,13 +23,13 @@ A 3D globe for exploring countries through space and time, on Android, iOS and t
 
 ### [🌅 Walldrift](https://github.com/Paarth2006/Walldrift)
 
-A native macOS menu bar app that changes Apple's live wallpapers with the sun. In development.
+A native macOS menu bar app that changes Apple's live wallpapers with the sun. Version 1.0 is out.
 
 - **Follows the real sky:** calculates sunrise and sunset on the Mac, offline
 - **Careful by design:** backs up your settings, checks each change and undoes it if macOS says no
 - **Native look:** Liquid Glass controls and a layered icon
 
-Swift 6, SwiftUI, no third-party dependencies
+**[Download Walldrift 1.0](https://github.com/Paarth2006/Walldrift/releases/latest)** · Swift 6, SwiftUI, no third-party dependencies
 
 ### [💸 AI Revenue Recovery Agent](https://github.com/Paarth2006/Revenue-Recovery-Agent)
 
