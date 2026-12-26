@@ -1,61 +1,46 @@
-# Hi, I'm Paarth 👋
+# Paarth Singh
 
-I'm a Computer Science student at Graphic Era University in Dehradun, India. I build **native iOS and macOS apps in Swift**, **cross-platform apps in Kotlin Multiplatform**, and **AI agents in Python**.
+I build apps for iPhone, Mac and beyond.<br>
+Computer Science student at Graphic Era University, India.
 
-I like taking an idea all the way: a clean interface, tests, and something you can open and try.
+<br>
 
-## 🚀 Featured work
+<img src="https://raw.githubusercontent.com/Paarth2006/Zeitreise/HEAD/App_ScreenShots/Time_Travel.gif" width="240" alt="Zeitreise's globe moving through historical maps">
 
-### [🌍 Zeitreise](https://github.com/Paarth2006/Zeitreise)
+### Zeitreise
 
-<a href="https://github.com/Paarth2006/Zeitreise"><img src="https://raw.githubusercontent.com/Paarth2006/Zeitreise/HEAD/App_ScreenShots/Time_Travel.gif" width="220" align="right" alt="Zeitreise's globe moving through historical maps"></a>
+Travel the world. And through time.<br>
+A 3D globe for Android, iOS and the web.
 
-A 3D globe for exploring countries through space and time, on Android, iOS and the web.
+[Try it in Chrome](https://paarth2006.github.io/Zeitreise/) &nbsp;·&nbsp; [Learn more](https://github.com/Paarth2006/Zeitreise)
 
-- **Hand-drawn globe:** projection, hit testing and camera in pure Kotlin, with no map SDK
-- **One codebase:** 9,948 shared lines and only 64 of platform code
-- **Grounded AI guide:** Gemini suggests places, Wikipedia verifies them
-- **366 tests**, run on every push
+<br>
 
-**[Try it in Chrome](https://paarth2006.github.io/Zeitreise/)** · Kotlin, Compose Multiplatform, Koin, Ktor, Supabase
+### Walldrift
 
-<br clear="right">
+Your Mac, in step with the sun.<br>
+Live wallpapers that change with the light outside.
 
-### [🌅 Walldrift](https://github.com/Paarth2006/Walldrift)
+[Download](https://github.com/Paarth2006/Walldrift/releases/latest) &nbsp;·&nbsp; [Learn more](https://github.com/Paarth2006/Walldrift)
 
-A native macOS menu bar app that changes Apple's live wallpapers with the sun. Version 1.0 is out.
+<br>
 
-- **Follows the real sky:** calculates sunrise and sunset on the Mac, offline
-- **Careful by design:** backs up your settings, checks each change and undoes it if macOS says no
-- **Native look:** Liquid Glass controls and a layered icon
+### Revenue Recovery Agent
 
-**[Download Walldrift 1.0](https://github.com/Paarth2006/Walldrift/releases/latest)** · Swift 6, SwiftUI, no third-party dependencies
+Payments fail. This follows up.<br>
+An AI agent that finds out why, and knows when to stop.
 
-### [💸 AI Revenue Recovery Agent](https://github.com/Paarth2006/Revenue-Recovery-Agent)
+[Learn more](https://github.com/Paarth2006/Revenue-Recovery-Agent)
 
-An AI agent that helps businesses recover failed payments, built for the Razorpay AI Buildathon.
+<br>
 
-- **Decides case by case:** works out why a payment failed, then chooses SMS, WhatsApp, voice or email
-- **Knows when to stop:** never retries fraud flags, and stops when the customer pays
-- **Explains itself:** logs the reason for every decision
+### Open source
 
-Python, Gemini, FastAPI, Razorpay (test mode), Docker
+Contributor to [MyIP](https://github.com/jason5ng32/MyIP/pull/621).<br>
+In review at [SwiftFormat](https://github.com/nicklockwood/SwiftFormat/pull/3064) and [Boring Notch](https://github.com/TheBoredTeam/boring.notch/pulls/Paarth2006).
 
-## 🤝 Open source
+<br>
 
-- **[MyIP](https://github.com/jason5ng32/MyIP):** added CircleCI to the service status page ([merged](https://github.com/jason5ng32/MyIP/pull/621))
-- **[SwiftFormat](https://github.com/nicklockwood/SwiftFormat):** fixing a rule that could change the result of a calculation ([in review](https://github.com/nicklockwood/SwiftFormat/pull/3064))
-- **[Boring Notch](https://github.com/TheBoredTeam/boring.notch):** fixing bookmark dragging and the settings window in full screen (in review: [1831](https://github.com/TheBoredTeam/boring.notch/pull/1831), [1833](https://github.com/TheBoredTeam/boring.notch/pull/1833))
+Swift. Kotlin. Python.
 
-## 🛠️ What I work with
-
-| Area | Tools |
-| --- | --- |
-| **Apple platforms** | Swift, SwiftUI, Xcode |
-| **Cross-platform** | Kotlin Multiplatform, Compose Multiplatform, Ktor, Koin |
-| **AI and backend** | Python, Gemini, FastAPI, Supabase, PostgreSQL, SQLite, Docker |
-| **Foundations** | C, C++, data structures and algorithms, operating systems |
-
-## 📫 Say hello
-
-[LinkedIn](https://www.linkedin.com/in/paarth-singh-a98712229) · [Email](mailto:singh.paarth10@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/paarth-singh-a98712229) &nbsp;·&nbsp; [Email](mailto:singh.paarth10@gmail.com)
