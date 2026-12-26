@@ -41,6 +41,12 @@ An AI agent that helps businesses recover failed payments, built for the Razorpa
 
 Python, Gemini, FastAPI, Razorpay (test mode), Docker
 
+## 🤝 Open source
+
+- **[MyIP](https://github.com/jason5ng32/MyIP):** added CircleCI to the service status page ([merged](https://github.com/jason5ng32/MyIP/pull/621))
+- **[SwiftFormat](https://github.com/nicklockwood/SwiftFormat):** fixing a rule that could change the result of a calculation ([in review](https://github.com/nicklockwood/SwiftFormat/pull/3064))
+- **[Boring Notch](https://github.com/TheBoredTeam/boring.notch):** fixing bookmark dragging and the settings window in full screen (in review: [1831](https://github.com/TheBoredTeam/boring.notch/pull/1831), [1833](https://github.com/TheBoredTeam/boring.notch/pull/1833))
+
 ## 🛠️ What I work with
 
 | Area | Tools |
